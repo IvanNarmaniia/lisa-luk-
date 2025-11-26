@@ -1,0 +1,733 @@
+/* Обнуление и базовые настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background: #ffffff;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* Картинки и ссылки */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Списки и кнопки */
+ul {
+    list-style: none;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin-top: 0;
+    margin: 0;
+}
+
+
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 100%;
+    /* max-width: 1400px;
+    padding-left: 116px;
+    padding-right: 116px; */
+    min-width: 380px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* ----- Header mob ----- */
+
+.header {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    background: #DDF9FF
+}
+
+.header-container {
+    padding-left: 16px;
+    padding-right: 16px;
+    display: flex;
+   
+}
+
+
+.header-logo {
+    /* margin-right: 290px; */
+}
+
+.header-logo-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    background: linear-gradient(90deg, #6278b4 0%, rgba(98, 120, 180, 0.96) 67.71%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header-nav {
+    
+}
+
+.header-nav-list {
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 64px; */
+    display: none;
+}
+
+.header-nav-item {
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #3a2e2e;
+}
+
+/* -----hero mob----- */
+
+.hero {
+    padding-top: 32px;
+    padding-bottom: 40px;
+    background: #DDF9FF
+}
+
+
+.hero-cointainer {
+    padding-left: 16px;
+    padding-right: 16px;
+    display: flex;
+
+}
+
+.hero-box-text {}
+
+.hero-first-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #6278b4;
+    margin-bottom: 16px;
+  
+}
+
+.hero-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.04;
+    color: #3a2e2e;
+    width: 300px;
+    margin-bottom: 16px;
+}
+
+.hero-second-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.53;
+    color: #3a2e2e;
+    width: 214px;
+    margin-bottom: 32px;
+}
+
+.hero-btn {
+    border-radius: 30px;
+    background: #6278b4;
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.53;
+    color: #fff;
+    padding: 8px;
+}
+
+.hero-img {
+    width: 100%;
+}
+
+/* ---------features mob---------- */
+
+.features {
+    padding-top: 16px;
+    padding-bottom: 30px;
+    background: #fbfcff;
+}
+
+.features-container {
+    padding-left: 24px;
+    padding-right: 15px;
+}
+
+.features-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #3a2e2e;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.features-title::after {
+    content: "";
+    display: block;
+    border: 2px solid #6278b4;
+    width: 200px;
+    /* height: 0px; */
+    border-radius: 1px;
+    margin: 0 auto;
+    margin-top: 12px;
+}
+
+.features-list {
+    display: flex;
+    gap: 20px 20px;
+    flex-wrap: wrap;
+}
+
+.features-items {
+    /* width: calc((100% - 180px) / 3); */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.features-img {
+    margin-right: 15px;
+    margin-bottom: 50px;
+}
+
+.features-subtitle {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.53;
+    color: #3a2e2e;
+    margin-bottom: 25px;
+}
+
+.features-text {
+    font-family: "Jost", sans-serif;
+    font-size: 14px;
+    line-height: 1.53;
+    color: #3a2e2e;
+}
+
+.accent {
+    color: #4065cb;
+}
+
+/* -----------work mob------------- */
+.work {
+    padding-top: 30px;
+    padding-bottom: 60px;
+    background: #DDF9FF
+}
+
+.work-container {
+    padding-right: 15px;
+    padding-left: 20px;
+}
+
+.work-box {}
+
+.work-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 900;
+    font-size: 35px;
+    line-height: 1.53;
+    color: #6278b4;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+.work-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #3a2e2e;
+    width: 260px;
+    line-height: 1.4;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+}
+
+.work-img {
+    width: 453px;
+    height: 400px;
+    
+}
+
+/* ------team mob------ */
+
+.team {
+    padding-top: 32px;
+    padding-bottom: 65px;
+}
+
+.team-container {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.team-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 36px;
+    color: #3a2e2e;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.team-title::after {
+    content: "";
+    display: block;
+    border: 2px solid #6278b4;
+    width: 100px;
+    height: 0px;
+    border-radius: 2px;
+    margin: 0 auto;
+    margin-top: 25px;
+}
+
+.team-list {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    gap: 32px;
+}
+
+.team-item {
+    /* width: calc((100% - 64px) / 3); */
+}
+
+.team-img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+.team-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #3a2e2e;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.team-text::before {
+    content: "";
+    display: block;
+    border: 1px solid #3a2e2e;
+    width: 100px;
+    height: 0px;
+    border-radius: 1px;
+    margin: 0 auto;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+/* ------ Footer mob --------- */
+
+.footer {
+    background: #4b4b4b;
+    padding: 50px 80px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    border-top: 4px solid #4da3ff;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #6d7cff;
+}
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+    background: #6d7cff;
+    margin: 20px 0 40px 0;
+}
+
+.footer-title {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    gap: 12px;
+}
+
+.footer-icon {
+    color: #6d7cff;
+    font-size: 22px;
+}
+
+@media screen and (min-width: 768px) {
+    .container {
+            width: 100%;
+            max-width: 760px;
+            padding-left: 116px;
+            padding-right: 116px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+}
+
+@media screen and (min-width: 1200px) {
+.container {
+        width: 100%;
+        max-width: 1400px;
+        padding-left: 116px;
+        padding-right: 116px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    } 
+/* -------- Heder Desk */
+.header-logo {
+    margin-right: 290px;
+}
+
+.header-nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 64px;
+}
+   
+/* Hero Desk */
+.hero {
+    padding-top: 58px;
+    padding-bottom: 48px;
+    background: #DDF9FF
+}
+
+
+.hero-cointainer {
+    /* padding-left: 160px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-box-text {}
+
+.hero-first-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #6278b4;
+    margin-bottom: 16px;
+
+}
+
+.hero-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 1.04;
+    color: #3a2e2e;
+    width: 592px;
+    margin-bottom: 16px;
+}
+
+.hero-second-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.53;
+    color: #3a2e2e;
+    width: 214px;
+    margin-bottom: 32px;
+}
+
+.hero-btn {
+    border-radius: 30px;
+    background: #6278b4;
+    font-family: "Jost", sans-serif;
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 1.53;
+    color: #fff;
+    padding: 16px 22px 16px 22px;
+}
+
+/* ---------features mob---------- */
+
+.features {
+    padding-top: 40px;
+    padding-bottom: 60px;
+    background: #fbfcff;
+}
+
+.features-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: #3a2e2e;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.features-title::after {
+    content: "";
+    display: block;
+    border: 4px solid #6278b4;
+    width: 351px;
+    height: 0px;
+    border-radius: 2px;
+    margin: 0 auto;
+    margin-top: 25px;
+}
+
+.features-list {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px 90px;
+    flex-wrap: wrap;
+}
+
+.features-items {
+    width: calc((100% - 180px) / 3);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.features-img {
+    margin-right: 15px;
+    margin-bottom: 50px;
+}
+
+.features-subtitle {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.53;
+    color: #3a2e2e;
+    margin-bottom: 25px;
+}
+
+.features-text {
+    font-family: "Jost", sans-serif;
+    font-size: 14px;
+    line-height: 1.53;
+    color: #3a2e2e;
+}
+
+.accent {
+    color: #4065cb;
+}
+
+/* -----------work mob------------- */
+.work {
+    padding-top: 40px;
+    padding-bottom: 60px;
+    background: #DDF9FF
+}
+
+.work-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.work-box {}
+
+.work-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 1.53;
+    margin-top: 75px;
+    color: #6278b4;
+}
+
+.work-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #3a2e2e;
+    width: 260px;
+    line-height: 1.4;
+    margin-right: 195px;
+}
+
+.work-img {
+    width: 453px;
+    height: 499px;
+}
+
+/* ------team mob------ */
+
+.team {
+    padding-top: 32px;
+    padding-bottom: 65px;
+}
+
+.team-container {}
+
+.team-title {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: #3a2e2e;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.team-title::after {
+    content: "";
+    display: block;
+    border: 4px solid #6278b4;
+    width: 351px;
+    height: 0px;
+    border-radius: 2px;
+    margin: 0 auto;
+    margin-top: 25px;
+}
+
+.team-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.team-item {
+    width: calc((100% - 64px) / 3);
+}
+
+.team-img {}
+
+
+.team-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    color: #3a2e2e;
+    text-align: center;
+}
+
+.team-text::before {
+    content: "";
+    display: block;
+    border: 2px solid #3a2e2e;
+    width: 224px;
+    height: 0px;
+    border-radius: 2px;
+    margin: 0 auto;
+    margin-top: 25px;
+    margin-bottom: 24px;
+}
+
+/* ------ Footer mob --------- */
+
+.footer {
+    background: #4b4b4b;
+    padding: 50px 80px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    border-top: 4px solid #4da3ff;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #6d7cff;
+}
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+    background: #6d7cff;
+    margin: 20px 0 40px 0;
+}
+
+.footer-title {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    gap: 12px;
+}
+
+.footer-icon {
+    color: #6d7cff;
+    font-size: 22px;
+}
+
+}
